@@ -1,0 +1,7 @@
+node_modules/
+.env
+.vercel/
+dist/
+coverage/
+Thumbs.db
+*.log
